@@ -1,24 +1,27 @@
 class Solution {
-    
-    public int gcd(int a,int b){
+    public static int gcd(int a,int b){
         while(b!=0){
-            int temp = b;
-            b = a%b;
-            a = temp;
+            int temp=b;
+           b=a%b;
+            a=temp;
         }
         return a;
     }
 
+
     public int findGCD(int[] nums) {
-
-        int mx = Integer.MIN_VALUE;
-        int mn = Integer.MAX_VALUE;
-
-        for(int num : nums){
-            mx = Math.max(mx,num);
-            mn = Math.min(mn,num);
+     int min =nums[0];
+    int max=nums[0];
+    for(int i=0;i<nums.length;i++){
+        if(max<nums[i]){
+            max=nums[i];
         }
+        if(min>nums[i]){
+            min=nums[i];
+        }
+    }
+    return gcd(min,max);
 
-        return gcd(mx,mn);
+     
     }
 }
