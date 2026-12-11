@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/niyati5412/dsa-practice/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/niyati5412/dsa-practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/niyati5412/dsa-practice/tree/master/0860-lemonade-change) |
+| [0867-transpose-matrix](https://github.com/niyati5412/dsa-practice/tree/master/0867-transpose-matrix) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/niyati5412/dsa-practice/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1094-car-pooling](https://github.com/niyati5412/dsa-practice/tree/master/1094-car-pooling) |
 | [1250-check-if-it-is-a-good-array](https://github.com/niyati5412/dsa-practice/tree/master/1250-check-if-it-is-a-good-array) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/niyati5412/dsa-practice/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/niyati5412/dsa-practice/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/niyati5412/dsa-practice/tree/master/0412-fizz-buzz) |
+| [0867-transpose-matrix](https://github.com/niyati5412/dsa-practice/tree/master/0867-transpose-matrix) |
 | [1094-car-pooling](https://github.com/niyati5412/dsa-practice/tree/master/1094-car-pooling) |
 ## Matrix
 |  |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/niyati5412/dsa-practice/tree/master/0037-sudoku-solver) |
 | [0074-search-a-2d-matrix](https://github.com/niyati5412/dsa-practice/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/niyati5412/dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0867-transpose-matrix](https://github.com/niyati5412/dsa-practice/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/niyati5412/dsa-practice/tree/master/1672-richest-customer-wealth) |
 | [2643-row-with-maximum-ones](https://github.com/niyati5412/dsa-practice/tree/master/2643-row-with-maximum-ones) |
 ## Floyd's Cycle Finding Algorithm
