@@ -1,17 +1,19 @@
+
+import java.util.*;
+
 class Solution {
     public int getSecondLargest(int[] arr) {
-        int max=arr[0];
-        int secmax=-1;
-        for(int i=0;i<arr.length;i++){
-            if(arr[i]>max){
-                max=arr[i];
+
+        int n = arr.length;
+
+        Arrays.sort(arr);
+
+        for(int i = n-2; i >= 0; i--) {
+            if(arr[i] != arr[n-1]) {
+                return arr[i];
             }
         }
-        for(int i=0;i<arr.length;i++){
-            if(arr[i]!=max && arr[i]>secmax){
-                secmax=arr[i];
-            }
-        }
-            return secmax;
+
+        return -1;
     }
 }
